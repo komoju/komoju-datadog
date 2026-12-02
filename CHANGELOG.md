@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.7.1] - 2026-12-02
+
+### 💼 Other
+
+- *(deps)* Bump taiki-e/install-action from 2.90.5 to 2.90.7 ([#90](https://github.com/komoju/komoju-datadog/pull/90))
+- *(deps)* Bump taiki-e/install-action from 2.90.7 to 2.90.11 ([#92](https://github.com/komoju/komoju-datadog/pull/92))
+
 ## [0.7.0] - 2026-11-24
 
 ### 🚀 Features
