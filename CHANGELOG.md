@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.7.1] - 2026-12-10
+
+### 💼 Other
+
+- *(deps)* Bump taiki-e/install-action from 2.90.5 to 2.90.7 ([#90](https://github.com/komoju/komoju-datadog/pull/90))
+- *(deps)* Bump taiki-e/install-action from 2.90.7 to 2.90.11 ([#92](https://github.com/komoju/komoju-datadog/pull/92))
+- *(deps)* Bump http from 1.5.0 to 1.6.0 ([#93](https://github.com/komoju/komoju-datadog/pull/93))
+- *(deps)* Bump pin-project-lite from 0.2.18 to 0.2.19 ([#94](https://github.com/komoju/komoju-datadog/pull/94))
+- *(deps)* Bump release-plz/action from 0.5.148 to 0.5.149 ([#95](https://github.com/komoju/komoju-datadog/pull/95))
+- *(deps)* Bump taiki-e/install-action from 2.90.11 to 2.90.14 ([#96](https://github.com/komoju/komoju-datadog/pull/96))
+- *(deps)* Bump serde_json from 1.0.154 to 1.0.157 ([#97](https://github.com/komoju/komoju-datadog/pull/97))
+
 ## [0.7.0] - 2026-11-24
 
 ### 🚀 Features
