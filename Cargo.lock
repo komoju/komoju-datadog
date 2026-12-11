@@ -1198,9 +1198,9 @@ dependencies = [
 
 [[package]]
 name = "sqlx-datadog"
-version = "0.4.3"
+version = "0.4.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a9ef9bc8df9914c61749dccabd5da87573a6934a69903f1004ea2f48f7632b76"
+checksum = "3595128b560938b6b5a604bf06b658e16d722ddec43bc8454306d8ed86ac51d4"
 dependencies = [
  "quote",
  "syn 2.0.106",
